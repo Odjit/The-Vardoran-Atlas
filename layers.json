@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "world": {
+    "W": 88320,
+    "H": 88320,
+    "tile": 256,
+    "maxZoom": 9,
+    "minZoom": 0
+  },
+  "layers": [
+    {
+      "id": "f0",
+      "name": "Ground",
+      "type": "tile",
+      "urlTemplate": "tiles/day/f0/{z}/{x}/{y}.webp",
+      "defaultOn": true,
+      "base": true,
+      "opacity": 1.0,
+      "urlTemplateNight": "tiles/night/f0/{z}/{x}/{y}.webp"
+    },
+    {
+      "id": "roofs",
+      "name": "Roofs",
+      "type": "tile",
+      "urlTemplate": "tiles/day/roofs/{z}/{x}/{y}.webp",
+      "defaultOn": false,
+      "base": false,
+      "opacity": 1.0,
+      "urlTemplateNight": "tiles/night/roofs/{z}/{x}/{y}.webp"
+    }
+  ],
+  "hasNight": true
+}
